@@ -3,7 +3,7 @@
     <uses-permission android:name="android.permission.CAMERA"/>
 
     <application
-        android:label="face_recognition_demo"
+        android:label="Live Face Detection And Recognition"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
